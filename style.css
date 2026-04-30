@@ -1,0 +1,168 @@
+ @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital@0;1&display=swap');
+body{
+    font-family: 'roboto', sans-serif;
+}
+
+/* Navbar */
+.navbar{
+    background-color: #e7c5bc;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 90px;
+    z-index: 2;
+    
+}
+
+.navbar ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 20px 20px;
+    cursor: 1;
+}
+.navbar ul li:hover{
+    background-color: #f4f4f4;
+    border-radius: 10px;
+}
+
+
+ .list{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.list li {
+    margin-bottom: 10px;
+    border-bottom: solid 1px;
+
+}
+/* table */
+.table h2{
+    padding-left: 20px;
+    padding-top: 10px;
+}
+.table{
+    width: 100%;
+    background: #eba693;
+    border-radius: 15px;
+    font-size: 18px;
+}
+.table td{
+        text-align: center;
+        padding-bottom: 10px;
+
+}
+
+.table td:hover{
+    background: #eeefff;
+    border-radius: 15px;
+}
+table tr:nth-child(even){
+    background: #eee;
+    border-radius: 15px;
+} 
+
+.table table{
+    margin-left: 20px;
+    background-color: #ede4d4;
+    border: 1px solid black;
+     border-radius: 15px;
+}
+.table table thead th{
+    background: #aee7e5;
+    padding: 0px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+
+}
+/* contact form */
+input{
+    background-color: #aee7e5;
+    border-bottom: 1px solid black;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    
+}
+textarea{
+    background-color: #aee7e5;
+    border: 1px solid black;
+    border-radius: 15px;
+}
+button{
+    background-color: #202524;
+    color: #fff;
+}
+a{
+    color: #333;
+    text-decoration: none;
+    transition: all .2s;
+}
+a:hover {
+    color: blue;
+    font-size: 20px;
+}
+/* a:visited{
+    color: blue;
+} */
+ .links:active{
+    color: blue;
+ }
+ .contact1 button{
+    background-color: #111;
+    padding: 10px 15px;
+    border: 1px solid black;
+    /* cursor: pointer; делает курсор активным */
+    border-radius: 5px; 
+    font-family: inherit;
+    cursor: pointer;
+ }
+ .contact1 button:hover{
+    opacity: .8;
+    color: orange;
+ }
+.links{
+    word-spacing: 10px;
+}
+
+
+#head {
+    display: flex; 
+     text-align: left; 
+    margin-bottom: 20px;
+    margin-top: 110px;
+
+}
+#head img{
+    width: 250px;
+    border-radius: 15px;
+}
+#head h1{
+    padding-left: 10px;
+}
+#head p{
+    padding-left: 10px;
+}
+main{
+    margin-top: 20px;
+}
+
+/* about me */
+.about-me{
+    background-color: #bde8c6;
+    border-radius: 15px;
+    padding: 20px;
+    font-size: 18px;
+}
+.contact1{
+    background-color: #aee7e5;
+    border-radius: 15px;
+    padding: 20px;
+    font-size: 18px;
+    margin-top: 25px;
+}
+.name, .email, .messge {
+    margin-bottom: 15px;
+    display: inline-block;
+}
